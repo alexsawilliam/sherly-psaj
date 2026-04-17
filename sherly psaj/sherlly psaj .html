@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Ekstrakurikuler Sekolah</title>
+    <style>
+       
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+
+        header h1 {
+            margin-bottom: 0.5rem;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        /* Grid System for Cards */
+        .ekskul-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        /* Card Style */
+        .card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 1.5rem;
+        }
+
+        .card-content h3 {
+            margin-bottom: 0.5rem;
+            color: #2c3e50;
+        }
+
+        .card-content p {
+            font-size: 0.9rem;
+            color: #666;
+            margin-bottom: 1rem;
+        }
+
+        .btn-daftar {
+            display: inline-block;
+            background-color: #3498db;
+            color: white;
+            padding: 0.5rem 1rem;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 0.9rem;
+        }
+
+        .btn-daftar:hover {
+            background-color: #2980b9;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background-color: #2c3e50;
+            color: white;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Daftar Ekstrakurikuler</h1>
+        <p>Kembangkan Potensi dan Bakatmu Bersama Kami</p>
+    </header>
+
+    <div class="container">
+        <div class="ekskul-grid">
+
+            <!-- Ekskul 1 -->
+            <div class="card">
+                <img src="sherly.jpg"width="100"height="100"
+                <div class="card-content">
+                    <h3>Pramuka</h3>
+                    <p>Membentuk karakter mandiri, disiplin, dan cinta tanah air.</p>
+                    <a href="https://www.google.com/imgres?q=pramuka&imgurl=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fid%2Fa%2Fa8%2FGerakan_Pramuka.png&imgrefurl=https%3A%2F%2Fid.wikipedia.org%2Fwiki%2FGerakan_Pramuka_Indonesia&docid=X4lnYupzUQKCmM&tbnid=FaIkT6hiYgz6gM&vet=12ahUKEwi8_ZCAofSTAxXqTGcHHWH7FOkQnPAOegQIFxAB..i&w=326&h=326&hcb=2&ved=2ahUKEwi8_ZCAofSTAxXqTGcHHWH7FOkQnPAOegQIFxAB"""
+                    class="btn-daftar">Detail</a>
+                </div>
+            </div>
+
+            <!-- Ekskul 2 -->
+            <div class="card">
+                <img src="download.png"Pencak Silat">
+                <div class="card-content">
+                    <h3>Pencak Silat</h3>
+                    <p>Wadah melestarikan budaya dan olahraga bela diri tradisional.</p>
+                    <a href="https://e-ujian.id/sejarah-pencak-silat-tujuan-dan-manfaatnya-bagi-siswa/""
+                     class="btn-daftar">Detail</a>
+                </div>
+            </div>
+
+            <!-- Ekskul 3 -->
+            <div class="card">
+                <img src="jmbdddddddd.jpg"
+                <div class="card-content">
+                    <h3>Sepak Bola</h3>
+                    <p>Mengasah bakat sepak bola dan kerjasama tim yang solid.</p>
+                    <a href="https://www.republika.id/posts/28104/timnas-sepak-bola-indonesia-dan-thailand-saling-hormat"""
+                     class="btn-daftar">Detail</a>
+                </div>
+            </div>
+
+            <!-- Ekskul 4 -->
+            <div class="card">
+                <img src="download.jpg"Musik/Band">
+                <div class="card-content">
+                    <h3>Seni Musik</h3>
+                    <p>Tempat menyalurkan hobi bermusik dan kreativitas seni.</p>
+                    <a href="https://repositori.kemendikdasmen.go.id/19387/1/Kelas%20XI_Seni%20Budaya%28Seni%20Musik%29_KD%203.1.pdf"""
+                     class="btn-daftar">Detail</a>
+                </div>
+            </div>
+            
+            <!-- Ekskul 5 -->
+            <div class="card">
+                <img src="ass.jpg"Robotik">
+                <div class="card-content">
+                    <h3>Robotik</h3>
+                    <p>Belajar teknologi, pemrograman, dan perakitan robot modern.</p>
+                    <a href="https://id.wikipedia.org/wiki/Robotika"""
+                     class="btn-daftar">Detail</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>Copywrite:sherly Psaj Ekskul Web</p>
+    </footer>
+
+</body>
+</html>
